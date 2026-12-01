@@ -98,6 +98,7 @@ Want to contribute?
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0162-find-peak-element) |
@@ -304,6 +305,7 @@ Want to contribute?
 | [0037-sudoku-solver](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0128-longest-consecutive-sequence) |
 | [0142-linked-list-cycle-ii](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0202-happy-number) |
@@ -712,4 +714,8 @@ Want to contribute?
 |  |
 | ------- |
 | [0607-sales-person](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0607-sales-person) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
