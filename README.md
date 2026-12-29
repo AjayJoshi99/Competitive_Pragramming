@@ -81,6 +81,7 @@ Want to contribute?
 | [0040-combination-sum-ii](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0063-unique-paths-ii) |
@@ -304,6 +305,7 @@ Want to contribute?
 | [0003-longest-substring-without-repeating-characters](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0013-roman-to-integer) |
 | [0037-sudoku-solver](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0128-longest-consecutive-sequence) |
@@ -335,6 +337,7 @@ Want to contribute?
 |  |
 | ------- |
 | [0015-3sum](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0215-kth-largest-element-in-an-array) |
@@ -385,6 +388,7 @@ Want to contribute?
 | [0014-longest-common-prefix](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/AjayJoshi99/Competitive_Pragramming/tree/master/0076-minimum-window-substring) |
