@@ -1,3 +1,9 @@
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
-        return not len(nums) == len(list(set(nums)))
+    def containsDuplicate(self, nums: list[int]) -> bool:
+        visited = set()
+
+        for num in nums: 
+            if num in visited : return True
+            visited.add(num)
+        
+        return False
