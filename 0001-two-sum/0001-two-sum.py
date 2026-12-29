@@ -1,10 +1,10 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-        numMap = {}
-        n = len(nums)
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        helper = dict()
 
-        for i in range(n):
-            complement = target - nums[i]
-            if complement in numMap:
-                return [numMap[complement], i]
-            numMap[nums[i]] = i
+        for i in range(len(nums)):
+            if nums[i] in helper : 
+                return [helper[nums[i]], i]
+            helper.update({target-nums[i] : i})
+
+        return -1
